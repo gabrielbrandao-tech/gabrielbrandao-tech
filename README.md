@@ -14,7 +14,7 @@ Atualmente atuo como PJ, realizando atendimentos N3 em campo e desenvolvendo pro
 - Backup e documentação técnica
 
 ## 📌 Portfólio
-👉 https://gabrielbrandao-tech.github.io
+👉 https: https://gabriel-brandao.dev/
 
 ## 📫 Contato
 Freelancer PJ disponível para projetos.
