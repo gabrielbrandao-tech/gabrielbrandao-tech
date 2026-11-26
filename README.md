@@ -6,7 +6,7 @@
 Atualmente atuo como PJ, realizando atendimentos N3 em campo e desenvolvendo projetos web no tempo livre.
 
 ## 🚀 Tecnologias
-- HTML, CSS, JavaScript
+- HTML, CSS, JavaScript, MYSQL/NOSQL
 - Git & GitHub
 - PWA
 - Suporte Técnico N3
